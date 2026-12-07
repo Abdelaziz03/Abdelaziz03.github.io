@@ -328,10 +328,18 @@
       </div>
 
       <div class="pub">
+        <div class="venue">WSC 2026<br>Industry Track</div>
+        <div>
+          <h3>Towards Dynamic Material Flow Digital Twins for Industrial Circularity Hubs</h3>
+          <p>Extended abstract and poster on dynamic material flow digital twins for industrial circularity hubs.</p>
+        </div>
+      </div>
+
+      <div class="pub">
         <div class="venue">arXiv 2026</div>
         <div>
           <h3>BE-MDP: Budgeted Exploration in Volatile MDPs</h3>
-          <p>Offline-to-online reinforcement learning with an adaptive Lagrangian for exploration under a hard budget, in environments whose dynamics shift over time. Under submission to AAAI 2027.</p>
+          <p>Offline-to-online reinforcement learning with an adaptive Lagrangian for exploration under a hard budget, in environments whose dynamics shift over time. Current version under review.</p>
         </div>
       </div>
 
@@ -354,9 +362,11 @@
           <p>I'm a PhD researcher at <b>CentraleSupélec (LGI, Université Paris-Saclay)</b>, working with <b>GE HealthCare</b> on AI-driven digital twins for the circular supply chain of MRI and CT spare parts. The core question: when a part disappears from a global system, did it physically leave, or did the data just lose track of it?</p>
           <p>My toolkit sits at the intersection of <b>reinforcement learning</b>, <b>graph machine learning</b>, and <b>probabilistic modeling</b>, applied to messy, large-scale industrial data. On the side, I care a lot about language models that work natively in <b>Arabic</b> and other underserved languages, which is where my NLP projects live.</p>
           <p>Before the PhD: a double engineering degree from École Centrale Casablanca and CentraleSupélec (AI specialization), with stops at SLB, Carrefour, and Illuin Technology along the way.</p>
+          <p>Outside the lab, I'm co-founding an early-stage <b>health-tech startup</b>: an AI wellbeing assistant that reads biosignals and responds with calming audio, with a working sensor and software prototype.</p>
         </div>
         <div>
           <div class="fact"><span class="k">Currently</span><span>PhD Researcher, CentraleSupélec × GE HealthCare</span></div>
+          <div class="fact"><span class="k">Building</span><span>Co-founder, early-stage health-tech startup</span></div>
           <div class="fact"><span class="k">Focus</span><span>Digital twins, RL, graph ML, multilingual NLP</span></div>
           <div class="fact"><span class="k">Education</span><span>CentraleSupélec · École Centrale Casablanca · ESSEC</span></div>
           <div class="fact"><span class="k">Languages</span><span>Arabic (native), French, English</span></div>
@@ -383,6 +393,30 @@
 <script>
 const projects = [
   {
+    cat:"systems", catLabel:"Startup · Health tech",
+    title:"Biosignal Wellbeing Assistant",
+    desc:"Early-stage startup I am co-founding: an AI assistant that reads biosignals such as brain and heart activity and responds with calming audio, for stress and focus. Sensor and software prototype working.",
+    tags:["Biosignals","Signal processing","AI assistant"],
+    badge:"Co-founder",
+    link:"", linkLabel:""
+  },
+  {
+    cat:"ml", catLabel:"Open source · Time series",
+    title:"Timestral & TimesFM 3 in Hugging Face Transformers",
+    desc:"Open pull requests porting two time-series foundation models to the Transformers library: Mistral's Timestral, with outputs checked for parity against the reference checkpoints, and Google's TimesFM 3.",
+    tags:["Transformers","Time series","Open source"],
+    badge:"Open PR",
+    link:"https://github.com/huggingface/transformers/pull/51337", linkLabel:"Pull request"
+  },
+  {
+    cat:"ml", catLabel:"Open source · Forecasting",
+    title:"Demand Forecasting Cookbook with Timestral",
+    desc:"Open pull request to Mistral's cookbook: a worked demand forecasting example built on the Timestral time-series model.",
+    tags:["Forecasting","Time series","Mistral"],
+    badge:"Open PR",
+    link:"https://github.com/mistralai/cookbook/pull/465", linkLabel:"Pull request"
+  },
+  {
     cat:"research", catLabel:"Research · RL",
     title:"MA-HGRL: Hierarchical Graph RL for BOM Optimization",
     desc:"Memory-augmented hierarchical graph reinforcement learning agent for bill-of-materials optimization. Accepted at the NeurIPS 2025 AI for Science workshop.",
@@ -393,7 +427,7 @@ const projects = [
   {
     cat:"research", catLabel:"Research · RL",
     title:"BE-MDP / HOUCIN: Budgeted Exploration in Volatile MDPs",
-    desc:"Offline-to-online RL with an adaptive Lagrangian for exploring under a hard budget when environment dynamics drift. arXiv preprint, targeting AAAI 2027.",
+    desc:"Offline-to-online RL with an adaptive Lagrangian for exploring under a hard budget when environment dynamics drift. Current version under review.",
     tags:["RL","Offline RL","Lagrangian"],
     badge:"arXiv 2026",
     link:"", linkLabel:"Preprint"
@@ -619,7 +653,7 @@ render('all');
 // Email assembled at click time so the address never sits in the page source
 document.getElementById('email-link').addEventListener('click', function(e){
   e.preventDefault();
-  const u = ['abdelaziz','guelfane','4'].join('');
+  const u = ['guelfane','a'].join('');
   const d = ['gmail','com'].join('.');
   location.href = 'mailto:' + u + String.fromCharCode(64) + d;
 });
